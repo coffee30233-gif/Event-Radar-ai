@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:06:47.719946+00:00",
+  "generatedAt": "2026-12-18T01:43:34.043510+00:00",
   "sources": [
     "culture",
     "manual"
@@ -40,7 +40,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-619e1cadd083a3a56c535538",
@@ -76,7 +76,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-620a3747d083a31f047813f1",
@@ -112,7 +112,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6220a0e5d083a32d5c8c8dc5",
@@ -148,7 +148,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-62273864d083a32d5c8c8e4f",
@@ -184,7 +184,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-63ef217c31be352145f9ff2b",
@@ -220,7 +220,7 @@
         "estimatedStayMinutes": 30,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-65eaa9c931bef923aa07d72e",
@@ -258,7 +258,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-690969148f15ccefbf34d1d6",
@@ -296,7 +296,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-68ef6e8b07f374a51cc171c4",
@@ -332,7 +332,7 @@
         "estimatedStayMinutes": 30,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-694717bc26b32416dc348f72",
@@ -370,7 +370,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69616b5026b3243dd4e6acc8",
@@ -408,7 +408,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-697290a426b32454e437c3c8",
@@ -445,7 +445,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": true
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a18a67726b3243414cccc4d",
@@ -483,7 +483,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69a0b2c426b32454e437cb66",
@@ -521,7 +521,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-693c63b126b32416dc348c44",
@@ -558,7 +558,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69843545eb43ce229cb24535",
@@ -595,7 +595,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa7bb26b3243b1ca0c06e",
@@ -631,7 +631,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-697fae3726b32454e437c65b",
@@ -668,7 +668,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-68950a2f26b324477c8a1474",
@@ -706,7 +706,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": true
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695053cf26b32416dc349157",
@@ -743,7 +743,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6958372526b32416dc34925d",
@@ -780,7 +780,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6966a24726b3243b1ca0bf57",
@@ -816,7 +816,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a20817e26b3243414ccceb6",
@@ -854,7 +854,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695053cf26b32416dc349159",
@@ -892,7 +892,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695053d026b32416dc349161",
@@ -930,7 +930,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695053d026b32416dc349165",
@@ -967,7 +967,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6958372626b32416dc349266",
@@ -1004,7 +1004,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6941cd8a26b32416dc348d6f",
@@ -1041,7 +1041,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": true
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-67d8874426b32408680bed6f",
@@ -1079,7 +1079,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-68f2a6ac26b324253c0da51d",
@@ -1116,7 +1116,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69013dae26b324253c0da913",
@@ -1154,7 +1154,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-690ba12b26b324253c0dabb3",
@@ -1192,7 +1192,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-690ba12c26b324253c0dabcc",
@@ -1229,7 +1229,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": true
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-690ba12d26b324253c0dabcf",
@@ -1267,7 +1267,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6928c79826b32445dce6f36f",
@@ -1305,7 +1305,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6930a89b26b32445dce6f58a",
@@ -1342,7 +1342,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6930a89b26b32445dce6f58c",
@@ -1380,7 +1380,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-693b160f26b32416dc348c39",
@@ -1418,7 +1418,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-693dcdbc26b32416dc348c93",
@@ -1456,7 +1456,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6941cd8926b32416dc348d6c",
@@ -1493,7 +1493,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": true
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6941cd8a26b32416dc348d6d",
@@ -1531,7 +1531,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": true
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6941cd8a26b32416dc348d6e",
@@ -1568,7 +1568,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": true
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-694717bc26b32416dc348f70",
@@ -1605,7 +1605,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-694717bc26b32416dc348f73",
@@ -1642,7 +1642,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-694b125a26b32416dc349054",
@@ -1680,7 +1680,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-694c63f426b32416dc3490b9",
@@ -1717,7 +1717,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-694c63f426b32416dc3490ba",
@@ -1754,7 +1754,7 @@
         "estimatedStayMinutes": 30,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695053cf26b32416dc349153",
@@ -1792,7 +1792,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695053cf26b32416dc349155",
@@ -1830,7 +1830,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": true
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695053cf26b32416dc349158",
@@ -1868,7 +1868,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695053cf26b32416dc34915a",
@@ -1905,7 +1905,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695053cf26b32416dc34915b",
@@ -1942,7 +1942,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695053cf26b32416dc34915c",
@@ -1979,7 +1979,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695053cf26b32416dc34915d",
@@ -2016,7 +2016,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695053d026b32416dc34915e",
@@ -2053,7 +2053,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695053d026b32416dc34915f",
@@ -2090,7 +2090,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695053d026b32416dc349160",
@@ -2127,7 +2127,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695053d026b32416dc349162",
@@ -2164,7 +2164,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695053d026b32416dc349163",
@@ -2202,7 +2202,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695053d026b32416dc349164",
@@ -2240,7 +2240,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695053d026b32416dc349166",
@@ -2277,7 +2277,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6958372226b32416dc34923f",
@@ -2314,7 +2314,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6958372626b32416dc349268",
@@ -2352,7 +2352,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6958372626b32416dc349269",
@@ -2390,7 +2390,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6958372626b32416dc34926a",
@@ -2428,7 +2428,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69601b8d26b3243dd4e6ac96",
@@ -2466,7 +2466,7 @@
         "estimatedStayMinutes": 180,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6966a24626b3243b1ca0bf47",
@@ -2503,7 +2503,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6966a24726b3243b1ca0bf58",
@@ -2540,7 +2540,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6966a24726b3243b1ca0bf5a",
@@ -2578,7 +2578,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa7ad26b3243b1ca0c051",
@@ -2615,7 +2615,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa7bb26b3243b1ca0c065",
@@ -2653,7 +2653,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa7bb26b3243b1ca0c066",
@@ -2690,7 +2690,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa7bb26b3243b1ca0c067",
@@ -2727,7 +2727,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa7bb26b3243b1ca0c069",
@@ -2765,7 +2765,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa7bb26b3243b1ca0c070",
@@ -2802,7 +2802,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696e973c26b3243b1ca0c0f1",
@@ -2839,7 +2839,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": true
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696fe8b126b3243b1ca0c117",
@@ -2877,7 +2877,7 @@
         "estimatedStayMinutes": 180,
         "hasAircon": true
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696fe8b126b3243b1ca0c119",
@@ -2915,7 +2915,7 @@
         "estimatedStayMinutes": 180,
         "hasAircon": true
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696fe8b126b3243b1ca0c11a",
@@ -2953,7 +2953,7 @@
         "estimatedStayMinutes": 180,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696fe8b226b3243b1ca0c12d",
@@ -2991,7 +2991,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6977d85026b32454e437c459",
@@ -3029,7 +3029,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6977d86a26b32454e437c46e",
@@ -3067,7 +3067,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-697a6a5d26b32454e437c53d",
@@ -3104,7 +3104,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-697bbd1026b32454e437c59b",
@@ -3142,7 +3142,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-697d0dad26b32454e437c643",
@@ -3179,7 +3179,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-697fae3726b32454e437c65c",
@@ -3216,7 +3216,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-698cd2b326b32454e437c913",
@@ -3253,7 +3253,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-698cd2b426b32454e437c916",
@@ -3290,7 +3290,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-698e24b626b32454e437c968",
@@ -3328,7 +3328,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-698e24b626b32454e437c96a",
@@ -3367,7 +3367,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-698e24b626b32454e437c96c",
@@ -3405,7 +3405,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-698e24b726b32454e437c96e",
@@ -3442,7 +3442,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-698e24b726b32454e437c970",
@@ -3480,7 +3480,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-698e24b726b32454e437c971",
@@ -3517,7 +3517,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-699b6d5f26b32454e437ca39",
@@ -3555,7 +3555,7 @@
         "estimatedStayMinutes": 30,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-699b6d5f26b32454e437ca3a",
@@ -3593,7 +3593,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-699b6d5f26b32454e437ca3b",
@@ -3630,7 +3630,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-699b6d5f26b32454e437ca3c",
@@ -3668,7 +3668,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": false
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-699b6d6026b32454e437ca3e",
@@ -3706,7 +3706,7 @@
         "estimatedStayMinutes": 30,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69a34ae726b32454e437cbbd",
@@ -3744,7 +3744,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69b06ece26b3242a48a9d9d9",
@@ -3781,7 +3781,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69b1c11e26b3242a48a9da81",
@@ -3818,7 +3818,7 @@
         "estimatedStayMinutes": 30,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69b1c11e26b3242a48a9da82",
@@ -3854,7 +3854,7 @@
         "estimatedStayMinutes": 30,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69b1c11e26b3242a48a9da83",
@@ -3891,7 +3891,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69b1c11e26b3242a48a9da84",
@@ -3929,7 +3929,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69b1c11e26b3242a48a9da85",
@@ -3967,7 +3967,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69b1c11e26b3242a48a9da86",
@@ -4004,7 +4004,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69b1c11f26b3242a48a9da87",
@@ -4041,7 +4041,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69b1c11f26b3242a48a9da88",
@@ -4079,7 +4079,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69b1c11f26b3242a48a9da89",
@@ -4116,7 +4116,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": true
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69ea831b26b3242a48a9e62d",
@@ -4154,7 +4154,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a17562f26b3243414cccbd1",
@@ -4191,7 +4191,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a20817f26b3243414ccceb8",
@@ -4228,7 +4228,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a20817f26b3243414ccceba",
@@ -4266,7 +4266,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a3c35e526b3243414ccd588",
@@ -4304,7 +4304,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-690293fb26b324253c0da978",
@@ -4341,7 +4341,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695053cf26b32416dc349154",
@@ -4378,7 +4378,7 @@
         "estimatedStayMinutes": 40,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695053cf26b32416dc349156",
@@ -4416,7 +4416,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6958372626b32416dc349265",
@@ -4454,7 +4454,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6958372626b32416dc349267",
@@ -4491,7 +4491,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696954e026b3243b1ca0c007",
@@ -4529,7 +4529,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696954e026b3243b1ca0c00a",
@@ -4567,7 +4567,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa7bb26b3243b1ca0c068",
@@ -4604,7 +4604,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696fe8b126b3243b1ca0c115",
@@ -4642,7 +4642,7 @@
         "estimatedStayMinutes": 15,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696fe8b226b3243b1ca0c12a",
@@ -4679,7 +4679,7 @@
         "estimatedStayMinutes": 180,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a3d86d426b3243414ccd63e",
@@ -4717,7 +4717,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa7c526b3243b1ca0c073",
@@ -4754,7 +4754,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695053cf26b32416dc349152",
@@ -4792,7 +4792,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa7bb26b3243b1ca0c060",
@@ -4830,7 +4830,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa7bb26b3243b1ca0c061",
@@ -4868,7 +4868,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa7bb26b3243b1ca0c062",
@@ -4905,7 +4905,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa7bb26b3243b1ca0c064",
@@ -4942,7 +4942,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa7c526b3243b1ca0c071",
@@ -4980,7 +4980,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6973eb1426b32454e437c400",
@@ -5017,7 +5017,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-697a6a5b26b32454e437c53a",
@@ -5054,7 +5054,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69a0b2b726b32454e437cb64",
@@ -5091,7 +5091,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69ab2e8426b3242a48a9d92b",
@@ -5129,7 +5129,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69ab2e8526b3242a48a9d92d",
@@ -5167,7 +5167,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69b06ece26b3242a48a9d9d7",
@@ -5205,7 +5205,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69b06ece26b3242a48a9d9d8",
@@ -5243,7 +5243,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": true
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69b1c0fb26b3242a48a9da13",
@@ -5281,7 +5281,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69b1c0fb26b3242a48a9da15",
@@ -5319,7 +5319,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69b1c11f26b3242a48a9da8a",
@@ -5356,7 +5356,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": true
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69b1c11f26b3242a48a9da8b",
@@ -5394,7 +5394,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69b1c11f26b3242a48a9da8c",
@@ -5431,7 +5431,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69b1c11f26b3242a48a9da8d",
@@ -5469,7 +5469,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69da9c0926b3242a48a9e29f",
@@ -5507,7 +5507,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69f7a63626b3243414ccc55f",
@@ -5544,7 +5544,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69f7a63726b3243414ccc560",
@@ -5581,7 +5581,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a456ade26b32427d060407b",
@@ -5619,7 +5619,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69824f0c26b32454e437c6db",
@@ -5657,7 +5657,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa7bb26b3243b1ca0c05f",
@@ -5695,7 +5695,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa7bb26b3243b1ca0c063",
@@ -5733,7 +5733,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa7c526b3243b1ca0c072",
@@ -5770,7 +5770,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa7bb26b3243b1ca0c06d",
@@ -5807,7 +5807,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695ecb4526b3243dd4e6ac23",
@@ -5844,7 +5844,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695ecb4526b3243dd4e6ac24",
@@ -5881,7 +5881,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69714c7426b3243b1ca0c146",
@@ -5918,7 +5918,7 @@
         "estimatedStayMinutes": 30,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69b1c0fb26b3242a48a9da14",
@@ -5956,7 +5956,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa7bb26b3243b1ca0c06c",
@@ -5993,7 +5993,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695ecb3626b3243dd4e6ac19",
@@ -6030,7 +6030,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695ecb3726b3243dd4e6ac1a",
@@ -6068,7 +6068,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-695ecb3726b3243dd4e6ac1b",
@@ -6106,7 +6106,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69791c2026b32454e437c499",
@@ -6144,7 +6144,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-699a01e626b32454e437c9fb",
@@ -6181,7 +6181,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69b3117e26b3242a48a9db22",
@@ -6218,7 +6218,7 @@
         "estimatedStayMinutes": 30,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69ebd96026b3242a48a9e6b5",
@@ -6256,7 +6256,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-699f5a5926b32454e437cb40",
@@ -6293,7 +6293,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-699f5a5926b32454e437cb41",
@@ -6330,7 +6330,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6966a24726b3243b1ca0bf55",
@@ -6367,7 +6367,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6966a24726b3243b1ca0bf56",
@@ -6403,7 +6403,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696e972926b3243b1ca0c0e5",
@@ -6440,7 +6440,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69cec89126b3242a48a9e086",
@@ -6477,7 +6477,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696e972526b3243b1ca0c0d8",
@@ -6514,7 +6514,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69c6e4bb26b3242a48a9df14",
@@ -6551,7 +6551,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69c6e4b426b3242a48a9deea",
@@ -6588,7 +6588,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6958372626b32416dc349264",
@@ -6626,7 +6626,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6937401926b32445dce6f6b6",
@@ -6663,7 +6663,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa78026b3243b1ca0c040",
@@ -6699,7 +6699,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa78026b3243b1ca0c041",
@@ -6736,7 +6736,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa78026b3243b1ca0c042",
@@ -6773,7 +6773,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": true
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69714c9b26b3243b1ca0c16b",
@@ -6810,7 +6810,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6973eaea26b32454e437c3db",
@@ -6847,7 +6847,7 @@
         "estimatedStayMinutes": 30,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6973eb0b26b32454e437c3ec",
@@ -6884,7 +6884,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6973eb0c26b32454e437c3ed",
@@ -6922,7 +6922,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6973eb0c26b32454e437c3ee",
@@ -6960,7 +6960,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6973eb0c26b32454e437c3ef",
@@ -6998,7 +6998,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6973eb0c26b32454e437c3f0",
@@ -7036,7 +7036,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-698b826a26b32454e437c8b6",
@@ -7073,7 +7073,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-698f772d26b32454e437c994",
@@ -7111,7 +7111,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-698f772f26b32454e437c995",
@@ -7149,7 +7149,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696aa79226b3243b1ca0c046",
@@ -7186,7 +7186,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6984f0f026b32454e437c753",
@@ -7223,7 +7223,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69c6e4ba26b3242a48a9df0c",
@@ -7259,7 +7259,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a39871026b3243414ccd4fe",
@@ -7296,7 +7296,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-694f051c26b32416dc34910d",
@@ -7333,7 +7333,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696fe8b226b3243b1ca0c129",
@@ -7370,7 +7370,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696e972926b3243b1ca0c0e4",
@@ -7407,7 +7407,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69baf75126b3242a48a9dc6a",
@@ -7444,7 +7444,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69cec89226b3242a48a9e08a",
@@ -7481,7 +7481,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-697e5cfe26b32454e437c64a",
@@ -7518,7 +7518,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69bef2bd26b3242a48a9dd65",
@@ -7555,7 +7555,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69cec86626b3242a48a9e07a",
@@ -7591,7 +7591,7 @@
         "estimatedStayMinutes": 240,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69c6e4b726b3242a48a9df08",
@@ -7628,7 +7628,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696e972526b3243b1ca0c0d9",
@@ -7664,7 +7664,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69c6e4b526b3242a48a9deec",
@@ -7701,7 +7701,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69c6e4ba26b3242a48a9df0f",
@@ -7738,7 +7738,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-694f051c26b32416dc34910f",
@@ -7774,7 +7774,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696e973626b3243b1ca0c0ec",
@@ -7811,7 +7811,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-698cd2b426b32454e437c91e",
@@ -7848,7 +7848,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-699a019826b32454e437c9e9",
@@ -7884,7 +7884,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-694f051c26b32416dc349110",
@@ -7921,7 +7921,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69baf78026b3242a48a9dc6c",
@@ -7959,7 +7959,7 @@
         "estimatedStayMinutes": 30,
         "hasAircon": false
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-68f2a6a926b324253c0da4fc",
@@ -7997,7 +7997,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6920ec3b26b32445dce6f17a",
@@ -8035,7 +8035,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69cc269326b3242a48a9dfc1",
@@ -8072,7 +8072,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-698b826f26b32454e437c8c5",
@@ -8110,7 +8110,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69a88ccf26b3242a48a9d848",
@@ -8146,7 +8146,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a319df326b3243414ccd36d",
@@ -8183,7 +8183,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6984f0fe26b32454e437c79e",
@@ -8219,7 +8219,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69a9ddf926b3242a48a9d892",
@@ -8257,7 +8257,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69cec86626b3242a48a9e079",
@@ -8294,7 +8294,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": true
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69b06ec526b3242a48a9d9ae",
@@ -8331,7 +8331,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69ba56f426b3242a48a9dc4d",
@@ -8368,7 +8368,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a04ccf326b3243414ccc882",
@@ -8405,7 +8405,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69fe3b1026b3243414ccc6d4",
@@ -8442,7 +8442,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69e2848b26b3242a48a9e4cd",
@@ -8479,7 +8479,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a04ccf326b3243414ccc87f",
@@ -8516,7 +8516,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a04ccf326b3243414ccc880",
@@ -8554,7 +8554,7 @@
         "estimatedStayMinutes": 30,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69efc6bf26b3242a48a9e723",
@@ -8591,7 +8591,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69f33e3126b3243414ccc452",
@@ -8628,7 +8628,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69cec89f26b3242a48a9e0b7",
@@ -8665,7 +8665,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69dfe1ed26b3242a48a9e3bd",
@@ -8702,7 +8702,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69e284d026b3242a48a9e506",
@@ -8740,7 +8740,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a2b06f226b3243414ccd16b",
@@ -8778,7 +8778,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a3ed9eb26b3247a14361dd4",
@@ -8816,7 +8816,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a022afe26b3243414ccc75f",
@@ -8853,7 +8853,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a04ccc626b3243414ccc850",
@@ -8891,7 +8891,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a2714a726b3243414cccfed",
@@ -8928,7 +8928,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69f33e5226b3243414ccc4b2",
@@ -8966,7 +8966,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a0b631b26b3243414ccc9e1",
@@ -9004,7 +9004,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69e48794eb43c961d05406c8",
@@ -9042,7 +9042,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69fe3b9726b3243414ccc710",
@@ -9079,7 +9079,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a2714df26b3243414ccd025",
@@ -9116,7 +9116,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a2714e026b3243414ccd02c",
@@ -9153,7 +9153,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a18a6d926b3243414ccccdc",
@@ -9190,7 +9190,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a1f30f626b3243414ccce5a",
@@ -9227,7 +9227,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a28645226b3243414ccd0b1",
@@ -9265,7 +9265,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6ab08d9aeb4399d01039b1e5",
@@ -9302,7 +9302,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a2473a026b3243414cccfbf",
@@ -9340,7 +9340,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a1604ea26b3243414cccbc8",
@@ -9377,7 +9377,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a28644d26b3243414ccd09d",
@@ -9415,7 +9415,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a28644d26b3243414ccd09c",
@@ -9453,7 +9453,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a3c364626b3243414ccd601",
@@ -9491,7 +9491,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a4397f326b32427d0603fd8",
@@ -9528,7 +9528,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69fa47ba26b3243414ccc5f6",
@@ -9566,7 +9566,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a34414826b3243414ccd45a",
@@ -9603,7 +9603,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a34414826b3243414ccd45b",
@@ -9640,7 +9640,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a28645126b3243414ccd0af",
@@ -9677,7 +9677,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a456b3626b32427d06040ae",
@@ -9714,7 +9714,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a19f5f826b3243414cccd57",
@@ -9751,7 +9751,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a3835b026b3243414ccd49a",
@@ -9789,7 +9789,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": true
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a7d5c6beb436c2506e0fba6",
@@ -9826,7 +9826,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a9a70f9eb43f566f29c88fc",
@@ -9863,7 +9863,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6aa6541f26b324165c32e3d0",
@@ -9901,7 +9901,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6ace0259647a795d9251e66e",
@@ -9938,7 +9938,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6acf2331eb4399d01039b21c",
@@ -9975,7 +9975,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69de905826b3242a48a9e331",
@@ -10013,7 +10013,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6afe5bfd647ad3bb538f97a4",
@@ -10051,7 +10051,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6af2c7caeb43549b707fe251",
@@ -10089,7 +10089,7 @@
         "estimatedStayMinutes": 180,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6ae1b49026b3245efc753733",
@@ -10127,7 +10127,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6aeaf13f26b3245efc753784",
@@ -10165,7 +10165,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6aeaf13f26b3245efc753785",
@@ -10203,7 +10203,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6aeaf13f26b3245efc753786",
@@ -10241,7 +10241,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6afbfa90eb43b0845c061f72",
@@ -10278,7 +10278,7 @@
         "estimatedStayMinutes": 30,
         "hasAircon": true
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6af59e8eeb43b0845c061f69",
@@ -10316,7 +10316,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6aec3791647ad3bb538f9790",
@@ -10354,7 +10354,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-694076d926b32416dc348cca",
@@ -10391,7 +10391,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6ad46eeaeb43ead9f13aebcc",
@@ -10429,7 +10429,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6ad706a2eb43549b707fe23e",
@@ -10467,7 +10467,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6aeebf56eb43549b707fe24d",
@@ -10505,7 +10505,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6aeeeff126b3245efc7537a7",
@@ -10543,7 +10543,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b09470b647a94570fc7aeea",
@@ -10580,7 +10580,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": true
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b0560fa26b3245efc75386b",
@@ -10618,7 +10618,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6ae19da726b3245efc753732",
@@ -10656,7 +10656,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6afe9ad8eb43b0845c061f7c",
@@ -10694,7 +10694,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6afe9cb5eb43b0845c061f7e",
@@ -10732,7 +10732,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b04eb6a647ad3bb538f97b0",
@@ -10769,7 +10769,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69cc269326b3242a48a9dfba",
@@ -10806,7 +10806,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b07cad2647a94570fc7aee8",
@@ -10844,7 +10844,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-696805eb26b3243b1ca0bfac",
@@ -10882,7 +10882,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b1a5894eb4379f30b3bb4b7",
@@ -10920,7 +10920,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a2b070926b3243414ccd1f6",
@@ -10957,7 +10957,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b09562026b3245efc7538b3",
@@ -10995,7 +10995,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6afe96fa647ad3bb538f97ac",
@@ -11033,7 +11033,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b09562026b3245efc7538b4",
@@ -11071,81 +11071,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
-    },
-    {
-      "id": "culture-6b07a4fdeb435b8d5058a7a6",
-      "title": "EMBA雜誌我們學堂-12月場(20261217)",
-      "city": "未知",
-      "region": "未知",
-      "address": "",
-      "venue": "",
-      "lat": null,
-      "lon": null,
-      "category": "exhibition",
-      "start": "2026-12-17T19:00:00+08:00",
-      "end": "2026-12-17T21:00:00+08:00",
-      "price": "詳見官方資訊",
-      "isFree": false,
-      "url": "https://www.plus.emba.com.tw/%E6%88%91%E5%80%91%E5%AD%B8%E5%A0%82",
-      "sources": [
-        "culture"
-      ],
-      "popularityScore": 50,
-      "contentHash": "d4c07a288e4f7a89",
-      "aiSource": "gemini",
-      "ai": {
-        "bullets": [
-          "12/17晚間於Zoom進行90分鐘真人線上講座",
-          "主題聚焦主管關鍵對話力，邀請總經理施宇駿分享",
-          "適合新一代主管學習，提供影片回放與影音文章"
-        ],
-        "recommendReason": "用無壓力的線上直播課程，輕鬆提升團隊溝通與領導關鍵能力！",
-        "suitableFor": [
-          "獨自前往"
-        ],
-        "estimatedStayMinutes": 90,
-        "hasAircon": null
-      },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
-    },
-    {
-      "id": "culture-6b06a61326b3245efc753884",
-      "title": "12月高雄市電影館｜日光",
-      "city": "高雄市",
-      "region": "南部",
-      "address": "",
-      "venue": "",
-      "lat": null,
-      "lon": null,
-      "category": "exhibition",
-      "start": "2026-12-17T19:00:00+08:00",
-      "end": "2026-12-17T21:00:00+08:00",
-      "price": "詳見官方資訊",
-      "isFree": false,
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79H",
-      "sources": [
-        "culture"
-      ],
-      "popularityScore": 50,
-      "contentHash": "ecfd5fd5b96a4c30",
-      "aiSource": "gemini",
-      "ai": {
-        "bullets": [
-          "活動於2026年12月17日19:00至21:00舉行。",
-          "舉辦地點位於高雄市電影館，主題為《日光》。",
-          "門票相關收費與報名細節請參閱官方資訊。"
-        ],
-        "recommendReason": "晚上不妨到高雄市電影館看看《日光》，感受獨特的文藝氛圍吧！",
-        "suitableFor": [
-          "獨自前往",
-          "情侶",
-          "朋友聚會"
-        ],
-        "estimatedStayMinutes": 120,
-        "hasAircon": null
-      },
-      "updatedAt": "2026-12-17T02:01:14.573525+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6af88174eb43b0845c061f6d",
@@ -11182,235 +11108,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
-    },
-    {
-      "id": "culture-6b06a61326b3245efc753883",
-      "title": "12月高雄市電影館｜當風吹來奈義町",
-      "city": "高雄市",
-      "region": "南部",
-      "address": "",
-      "venue": "",
-      "lat": null,
-      "lon": null,
-      "category": "exhibition",
-      "start": "2026-12-17T19:00:00+08:00",
-      "end": "2026-12-23T19:00:00+08:00",
-      "price": "詳見官方資訊",
-      "isFree": false,
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79A",
-      "sources": [
-        "culture"
-      ],
-      "popularityScore": 50,
-      "contentHash": "b65385b7e2e651c8",
-      "aiSource": "gemini",
-      "ai": {
-        "bullets": [
-          "高雄市電影館推出「當風吹來奈義町」展覽。",
-          "展覽日期為 2026 年 12 月 17 日至 23 日。",
-          "票價資訊請以官方最新公告為準。"
-        ],
-        "recommendReason": "喜歡藝文展覽的朋友，不妨抽空到高雄市電影館走走吧！",
-        "suitableFor": [
-          "情侶",
-          "朋友聚會",
-          "獨自前往"
-        ],
-        "estimatedStayMinutes": 90,
-        "hasAircon": null
-      },
-      "updatedAt": "2026-12-17T02:01:14.573525+00:00"
-    },
-    {
-      "id": "culture-6b0804be26b3245efc75388e",
-      "title": "12月高雄市電影館｜無處安放我的雙眼",
-      "city": "高雄市",
-      "region": "南部",
-      "address": "",
-      "venue": "",
-      "lat": null,
-      "lon": null,
-      "category": "exhibition",
-      "start": "2026-12-17T19:00:00+08:00",
-      "end": "2026-12-24T19:00:00+08:00",
-      "price": "詳見官方資訊",
-      "isFree": false,
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3R",
-      "sources": [
-        "culture"
-      ],
-      "popularityScore": 50,
-      "contentHash": "fd5c3fac95381ff5",
-      "aiSource": "gemini",
-      "ai": {
-        "bullets": [
-          "活動名稱為「無處安放我的雙眼」，於高雄市電影館舉辦。",
-          "展覽時間從2026年12月17日持續至12月24日。",
-          "詳細票價與活動資訊，請參考高雄市電影館官方公告。"
-        ],
-        "recommendReason": "想沈浸在電影藝術氛圍的你，這檔展覽絕對不能錯過！",
-        "suitableFor": [
-          "情侶",
-          "朋友聚會",
-          "獨自前往"
-        ],
-        "estimatedStayMinutes": 90,
-        "hasAircon": null
-      },
-      "updatedAt": "2026-12-17T02:01:14.573525+00:00"
-    },
-    {
-      "id": "culture-6afeb30b26b3245efc75382c",
-      "title": "12月高雄市電影館｜南國再見，南國",
-      "city": "高雄市",
-      "region": "南部",
-      "address": "",
-      "venue": "",
-      "lat": null,
-      "lon": null,
-      "category": "exhibition",
-      "start": "2026-12-17T19:00:00+08:00",
-      "end": "2026-12-29T19:00:00+08:00",
-      "price": "詳見官方資訊",
-      "isFree": false,
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOSO2O",
-      "sources": [
-        "culture"
-      ],
-      "popularityScore": 50,
-      "contentHash": "7d61d6de274198ce",
-      "aiSource": "gemini",
-      "ai": {
-        "bullets": [
-          "12月於高雄市電影館放映經典電影《南國再見，南國》。",
-          "活動展演期間為2026年12月17日至12月29日。",
-          "票價及詳細場次請依官方最新公告為準。"
-        ],
-        "recommendReason": "來高雄市電影館重溫經典電影《南國再見，南國》，感受大螢幕的獨特魅力！",
-        "suitableFor": [
-          "情侶",
-          "朋友聚會",
-          "獨自前往"
-        ],
-        "estimatedStayMinutes": 120,
-        "hasAircon": null
-      },
-      "updatedAt": "2026-12-17T02:01:14.573525+00:00"
-    },
-    {
-      "id": "culture-6b06a61326b3245efc753888",
-      "title": "12月高雄市電影館｜燕尾蝶 4K全新修復版",
-      "city": "高雄市",
-      "region": "南部",
-      "address": "",
-      "venue": "",
-      "lat": null,
-      "lon": null,
-      "category": "exhibition",
-      "start": "2026-12-17T19:00:00+08:00",
-      "end": "2026-12-29T19:00:00+08:00",
-      "price": "詳見官方資訊",
-      "isFree": false,
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3K",
-      "sources": [
-        "culture"
-      ],
-      "popularityScore": 50,
-      "contentHash": "4bc9e27374c0a2bd",
-      "aiSource": "gemini",
-      "ai": {
-        "bullets": [
-          "高雄市電影館放映經典電影《燕尾蝶》4K全新修復版。",
-          "活動時間自2026年12月17日至12月29日止。",
-          "票價與詳細場次資訊請依官方公告為準。"
-        ],
-        "recommendReason": "經典大作《燕尾蝶》以4K修復重現大銀幕，影迷們千萬別錯過！",
-        "suitableFor": [
-          "情侶",
-          "朋友聚會",
-          "獨自前往"
-        ],
-        "estimatedStayMinutes": 150,
-        "hasAircon": null
-      },
-      "updatedAt": "2026-12-17T02:01:14.573525+00:00"
-    },
-    {
-      "id": "culture-6b06a61326b3245efc753885",
-      "title": "12月高雄市電影館｜袒裎相見",
-      "city": "高雄市",
-      "region": "南部",
-      "address": "",
-      "venue": "",
-      "lat": null,
-      "lon": null,
-      "category": "exhibition",
-      "start": "2026-12-17T19:00:00+08:00",
-      "end": "2026-12-30T19:00:00+08:00",
-      "price": "詳見官方資訊",
-      "isFree": false,
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC28",
-      "sources": [
-        "culture"
-      ],
-      "popularityScore": 50,
-      "contentHash": "253ad65bf5fb99b1",
-      "aiSource": "gemini",
-      "ai": {
-        "bullets": [
-          "高雄市電影館於12月舉辦「袒裎相見」展覽。",
-          "活動期間自2026年12月17日至12月30日。",
-          "詳細票價資訊請以官方公告為準。"
-        ],
-        "recommendReason": "想在年底感受影像藝術的魅力，來電影館走走很不錯喔！",
-        "suitableFor": [
-          "情侶",
-          "朋友聚會",
-          "獨自前往"
-        ],
-        "estimatedStayMinutes": 90,
-        "hasAircon": null
-      },
-      "updatedAt": "2026-12-17T02:01:14.573525+00:00"
-    },
-    {
-      "id": "culture-6b0804be26b3245efc75388f",
-      "title": "12月高雄市電影館｜沙丘：第三部",
-      "city": "高雄市",
-      "region": "南部",
-      "address": "",
-      "venue": "",
-      "lat": null,
-      "lon": null,
-      "category": "exhibition",
-      "start": "2026-12-17T19:00:00+08:00",
-      "end": "2026-12-31T19:00:00+08:00",
-      "price": "詳見官方資訊",
-      "isFree": false,
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3Z",
-      "sources": [
-        "culture"
-      ],
-      "popularityScore": 50,
-      "contentHash": "153836a191d84205",
-      "aiSource": "gemini",
-      "ai": {
-        "bullets": [
-          "活動於12月17日至12月31日期間舉辦",
-          "放映地點位於高雄市電影館",
-          "詳細票價資訊請洽詢官方管道查詢"
-        ],
-        "recommendReason": "喜歡科幻大片的你千萬別錯過，找個時間去電影館感受震撼畫面吧！",
-        "suitableFor": [
-          "情侶",
-          "朋友聚會",
-          "獨自前往"
-        ],
-        "estimatedStayMinutes": 150,
-        "hasAircon": null
-      },
-      "updatedAt": "2026-12-17T02:01:14.573525+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6afe607aeb43b0845c061f79",
@@ -11448,83 +11146,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
-    },
-    {
-      "id": "culture-6aeeeff126b3245efc7537a8",
-      "title": "《世紀首登：聖母峰1953》VR沉浸大展",
-      "city": "高雄市",
-      "region": "南部",
-      "address": "",
-      "venue": "",
-      "lat": null,
-      "lon": null,
-      "category": "exhibition",
-      "start": "2026-12-17T19:00:00+08:00",
-      "end": "2027-02-14T19:00:00+08:00",
-      "price": "詳見官方資訊",
-      "isFree": false,
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ",
-      "sources": [
-        "culture"
-      ],
-      "popularityScore": 50,
-      "contentHash": "2f3879a13143b7dc",
-      "aiSource": "gemini",
-      "ai": {
-        "bullets": [
-          "透過VR技術帶你深入體驗1953年攀登聖母峰的壯舉",
-          "展期從2026年12月中旬一路橫跨至2027年情人節",
-          "活動票價及詳細參觀資訊請以官方公告內容為準"
-        ],
-        "recommendReason": "戴上VR裝備挑戰世界最高峰，這體驗聽起來超熱血的！",
-        "suitableFor": [
-          "情侶",
-          "朋友聚會",
-          "獨自前往"
-        ],
-        "estimatedStayMinutes": 90,
-        "hasAircon": null
-      },
-      "updatedAt": "2026-12-17T02:01:14.573525+00:00"
-    },
-    {
-      "id": "culture-5b3dd544aaa378d7ca9a2e9a",
-      "title": "科博館《古代人說故事》南屯山仔腳遺址出土的鐵刀首亮相!",
-      "city": "台中市",
-      "region": "中部",
-      "address": "",
-      "venue": "",
-      "lat": null,
-      "lon": null,
-      "category": "exhibition",
-      "start": "2026-12-17T19:00:00+08:00",
-      "end": "2028-12-31T19:00:00+08:00",
-      "price": "詳見官方資訊",
-      "isFree": false,
-      "url": "http://www.nmns.edu.tw/ch/visit/price.htm",
-      "sources": [
-        "culture"
-      ],
-      "popularityScore": 50,
-      "contentHash": "f8421f34d961f8f0",
-      "aiSource": "gemini",
-      "ai": {
-        "bullets": [
-          "科博館更新《古代人說故事》常設展，結合動畫與多媒體互動。",
-          "展出南屯山仔腳首亮相鐵刀、安和遺址母與子等豐富考古成果。",
-          "透過多媒體呈現史前文化，能親體驗台灣古代人的生活方式。"
-        ],
-        "recommendReason": "快帶家人孩子來科博館看珍貴考古文物，用互動多媒體體驗古代人生活！",
-        "suitableFor": [
-          "親子",
-          "家人",
-          "獨自前往"
-        ],
-        "estimatedStayMinutes": 60,
-        "hasAircon": null
-      },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6ad051ac647ab5fb78a2d1c2",
@@ -11562,7 +11184,159 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
+    },
+    {
+      "id": "culture-6b0804be26b3245efc75388e",
+      "title": "12月高雄市電影館｜無處安放我的雙眼",
+      "city": "高雄市",
+      "region": "南部",
+      "address": "",
+      "venue": "",
+      "lat": null,
+      "lon": null,
+      "category": "exhibition",
+      "start": "2026-12-18T19:00:00+08:00",
+      "end": "2026-12-24T19:00:00+08:00",
+      "price": "詳見官方資訊",
+      "isFree": false,
+      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3R",
+      "sources": [
+        "culture"
+      ],
+      "popularityScore": 50,
+      "contentHash": "6fd73772d88b60b2",
+      "aiSource": "gemini",
+      "ai": {
+        "bullets": [
+          "活動時間為2026年12月18日至12月24日。",
+          "於高雄市電影館展出「無處安放我的雙眼」。",
+          "門票價格詳情請依官方最新資訊為主。"
+        ],
+        "recommendReason": "對展覽活動感興趣的話，不妨來高雄市電影館親自感受一下！",
+        "suitableFor": [
+          "獨自前往",
+          "情侶",
+          "朋友聚會"
+        ],
+        "estimatedStayMinutes": 60,
+        "hasAircon": null
+      },
+      "updatedAt": "2026-12-18T01:11:16.478449+00:00"
+    },
+    {
+      "id": "culture-6afeb30b26b3245efc75382c",
+      "title": "12月高雄市電影館｜南國再見，南國",
+      "city": "高雄市",
+      "region": "南部",
+      "address": "",
+      "venue": "",
+      "lat": null,
+      "lon": null,
+      "category": "exhibition",
+      "start": "2026-12-18T19:00:00+08:00",
+      "end": "2026-12-29T19:00:00+08:00",
+      "price": "詳見官方資訊",
+      "isFree": false,
+      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IOSO2O",
+      "sources": [
+        "culture"
+      ],
+      "popularityScore": 50,
+      "contentHash": "14b256840742f63d",
+      "aiSource": "gemini",
+      "ai": {
+        "bullets": [
+          "放映經典作品《南國再見，南國》。",
+          "展演期間為2026年12月18日至29日。",
+          "地點於高雄市電影館，票價請詳見官方。"
+        ],
+        "recommendReason": "想感受經典電影的獨特魅力嗎？快到高雄市電影館一起觀賞！",
+        "suitableFor": [
+          "情侶",
+          "朋友聚會",
+          "獨自前往"
+        ],
+        "estimatedStayMinutes": 120,
+        "hasAircon": null
+      },
+      "updatedAt": "2026-12-18T01:11:16.478449+00:00"
+    },
+    {
+      "id": "culture-6b06a61326b3245efc753888",
+      "title": "12月高雄市電影館｜燕尾蝶 4K全新修復版",
+      "city": "高雄市",
+      "region": "南部",
+      "address": "",
+      "venue": "",
+      "lat": null,
+      "lon": null,
+      "category": "exhibition",
+      "start": "2026-12-18T19:00:00+08:00",
+      "end": "2026-12-29T19:00:00+08:00",
+      "price": "詳見官方資訊",
+      "isFree": false,
+      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3K",
+      "sources": [
+        "culture"
+      ],
+      "popularityScore": 50,
+      "contentHash": "46bc0b36309dd6fd",
+      "aiSource": "gemini",
+      "ai": {
+        "bullets": [
+          "高雄市電影館放映《燕尾蝶》4K全新修復版",
+          "活動展演期間為2026年12月18日至29日",
+          "票價與具體場次資訊請詳見官方公告"
+        ],
+        "recommendReason": "熱愛經典電影的你別錯過，在大銀幕感受《燕尾蝶》4K修復版的魅力！",
+        "suitableFor": [
+          "情侶",
+          "朋友聚會",
+          "獨自前往"
+        ],
+        "estimatedStayMinutes": 150,
+        "hasAircon": null
+      },
+      "updatedAt": "2026-12-18T01:11:16.478449+00:00"
+    },
+    {
+      "id": "culture-6b06a61326b3245efc753885",
+      "title": "12月高雄市電影館｜袒裎相見",
+      "city": "高雄市",
+      "region": "南部",
+      "address": "",
+      "venue": "",
+      "lat": null,
+      "lon": null,
+      "category": "exhibition",
+      "start": "2026-12-18T19:00:00+08:00",
+      "end": "2026-12-30T19:00:00+08:00",
+      "price": "詳見官方資訊",
+      "isFree": false,
+      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC28",
+      "sources": [
+        "culture"
+      ],
+      "popularityScore": 50,
+      "contentHash": "18808c84b07594d0",
+      "aiSource": "gemini",
+      "ai": {
+        "bullets": [
+          "高雄市電影館12月推出「袒裎相見」展覽。",
+          "展期自2026年12月18日至12月30日止。",
+          "相關票價與詳細資訊請洽官方公告。"
+        ],
+        "recommendReason": "年末抽空到高雄市電影館看展，享受沉靜放鬆的藝術時光！",
+        "suitableFor": [
+          "情侶",
+          "獨自前往",
+          "朋友聚會"
+        ],
+        "estimatedStayMinutes": 90,
+        "hasAircon": null
+      },
+      "updatedAt": "2026-12-18T01:11:16.478449+00:00"
     },
     {
       "id": "culture-6b0804be26b3245efc753890",
@@ -11600,7 +11374,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b0804be26b3245efc753891",
@@ -11638,7 +11412,83 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
+    },
+    {
+      "id": "culture-6b0804be26b3245efc75388f",
+      "title": "12月高雄市電影館｜沙丘：第三部",
+      "city": "高雄市",
+      "region": "南部",
+      "address": "",
+      "venue": "",
+      "lat": null,
+      "lon": null,
+      "category": "exhibition",
+      "start": "2026-12-18T19:00:00+08:00",
+      "end": "2026-12-31T19:00:00+08:00",
+      "price": "詳見官方資訊",
+      "isFree": false,
+      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVCC3Z",
+      "sources": [
+        "culture"
+      ],
+      "popularityScore": 50,
+      "contentHash": "b584fe28e0c6314a",
+      "aiSource": "gemini",
+      "ai": {
+        "bullets": [
+          "高雄市電影館於12月18日至31日放映《沙丘：第三部》。",
+          "活動期間為2026年12月18日至12月31日。",
+          "票價與詳細售票資訊請參閱官方公告。"
+        ],
+        "recommendReason": "到高雄市電影館觀賞《沙丘：第三部》，感受震撼的大銀幕魅力！",
+        "suitableFor": [
+          "情侶",
+          "朋友聚會",
+          "獨自前往"
+        ],
+        "estimatedStayMinutes": 150,
+        "hasAircon": null
+      },
+      "updatedAt": "2026-12-18T01:11:16.478449+00:00"
+    },
+    {
+      "id": "culture-6aeeeff126b3245efc7537a8",
+      "title": "《世紀首登：聖母峰1953》VR沉浸大展",
+      "city": "高雄市",
+      "region": "南部",
+      "address": "",
+      "venue": "",
+      "lat": null,
+      "lon": null,
+      "category": "exhibition",
+      "start": "2026-12-18T19:00:00+08:00",
+      "end": "2027-02-14T19:00:00+08:00",
+      "price": "詳見官方資訊",
+      "isFree": false,
+      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I7E1FQ",
+      "sources": [
+        "culture"
+      ],
+      "popularityScore": 50,
+      "contentHash": "360b820e1e88b387",
+      "aiSource": "gemini",
+      "ai": {
+        "bullets": [
+          "結合VR技術重現1953年聖母峰首登的沉浸式展覽。",
+          "活動於高雄舉辦，展期為2026/12/18至2027/02/14。",
+          "門票價格與詳細展演場地依官方最新資訊為主。"
+        ],
+        "recommendReason": "帶你戴上VR重回1953年聖母峰首登現場，體驗極致震撼的冒險之旅！",
+        "suitableFor": [
+          "情侶",
+          "朋友聚會",
+          "獨自前往"
+        ],
+        "estimatedStayMinutes": 60,
+        "hasAircon": null
+      },
+      "updatedAt": "2026-12-18T01:11:16.478449+00:00"
     },
     {
       "id": "culture-6b1ce2d126b3246558cc50fd",
@@ -11676,7 +11526,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b1b956126b3246558cc50f4",
@@ -11714,7 +11564,7 @@
         "estimatedStayMinutes": 45,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b1a486126b3245efc753938",
@@ -11752,7 +11602,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b1b956126b3246558cc50f3",
@@ -11790,7 +11640,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b1b956026b3246558cc50f2",
@@ -11828,7 +11678,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b1b956126b3246558cc50f5",
@@ -11866,7 +11716,45 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
+    },
+    {
+      "id": "culture-5b3dd544aaa378d7ca9a2e9a",
+      "title": "科博館《古代人說故事》南屯山仔腳遺址出土的鐵刀首亮相!",
+      "city": "台中市",
+      "region": "中部",
+      "address": "",
+      "venue": "",
+      "lat": null,
+      "lon": null,
+      "category": "exhibition",
+      "start": "2026-12-18T19:00:00+08:00",
+      "end": "2028-12-31T19:00:00+08:00",
+      "price": "詳見官方資訊",
+      "isFree": false,
+      "url": "http://www.nmns.edu.tw/ch/visit/price.htm",
+      "sources": [
+        "culture"
+      ],
+      "popularityScore": 50,
+      "contentHash": "56a0fe49a9915800",
+      "aiSource": "gemini",
+      "ai": {
+        "bullets": [
+          "科博館更新常設展，結合動畫與多媒體互動呈現古代生活。",
+          "首度展出南屯山仔腳鐵刀、安和遺址母與子等豐碩考古成果。",
+          "展期自2026年12月18日開展，歡迎前往參觀常設展。"
+        ],
+        "recommendReason": "結合豐富考古文物與多媒體互動，帶你輕鬆穿越體驗臺灣古代人的生活！",
+        "suitableFor": [
+          "親子",
+          "家人",
+          "獨自前往"
+        ],
+        "estimatedStayMinutes": 60,
+        "hasAircon": null
+      },
+      "updatedAt": "2026-12-18T01:11:16.478449+00:00"
     },
     {
       "id": "culture-6aec434c26b3245efc753791",
@@ -11903,7 +11791,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b1bdaf326b3246558cc50f6",
@@ -11941,7 +11829,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b094242eb435b8d5058a7aa",
@@ -11978,7 +11866,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b1a0c6f647a94570fc7aefe",
@@ -12015,7 +11903,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": true
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6afc0ec726b3245efc753805",
@@ -12052,7 +11940,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b09554d26b3245efc7538b0",
@@ -12090,7 +11978,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b09554d26b3245efc7538b1",
@@ -12128,7 +12016,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6aed8750eb43549b707fe24b",
@@ -12165,7 +12053,7 @@
         "estimatedStayMinutes": 360,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6aece9f126b3245efc753797",
@@ -12202,7 +12090,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6adaf45a647ad3bb538f9780",
@@ -12240,7 +12128,7 @@
         "estimatedStayMinutes": 240,
         "hasAircon": false
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6afd371beb43b0845c061f75",
@@ -12278,7 +12166,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b168a1226b3245efc75391a",
@@ -12316,7 +12204,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b1501d4647a94570fc7aef9",
@@ -12354,7 +12242,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-5cd25532aaa3f054c2cc6bad",
@@ -12392,7 +12280,7 @@
         "estimatedStayMinutes": 180,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b03e5d9eb43b0845c061f81",
@@ -12430,7 +12318,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6afeb30b26b3245efc75382a",
@@ -12468,7 +12356,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69de905826b3242a48a9e32c",
@@ -12506,7 +12394,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b007557eb43b0845c061f7f",
@@ -12543,7 +12431,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b09554d26b3245efc7538b2",
@@ -12581,7 +12469,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b13ec0feb435b8d5058a7b1",
@@ -12618,7 +12506,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b124265eb435b8d5058a7b0",
@@ -12655,7 +12543,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b06a61326b3245efc753881",
@@ -12693,7 +12581,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-691e361026b32445dce6f05b",
@@ -12730,7 +12618,45 @@
         "estimatedStayMinutes": 150,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.573525+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
+    },
+    {
+      "id": "culture-6b06a61326b3245efc753883",
+      "title": "12月高雄市電影館｜當風吹來奈義町",
+      "city": "高雄市",
+      "region": "南部",
+      "address": "",
+      "venue": "",
+      "lat": null,
+      "lon": null,
+      "category": "exhibition",
+      "start": "2026-12-23T19:00:00+08:00",
+      "end": "2026-12-23T21:00:00+08:00",
+      "price": "詳見官方資訊",
+      "isFree": false,
+      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1IVC79A",
+      "sources": [
+        "culture"
+      ],
+      "popularityScore": 50,
+      "contentHash": "dee482fe08f0a82c",
+      "aiSource": "gemini",
+      "ai": {
+        "bullets": [
+          "活動時間為2026年12月23日晚上7點至9點。",
+          "地點位於高雄市電影館，播映《當風吹來奈義町》。",
+          "相關票價與購票資訊請依官方公告為準。"
+        ],
+        "recommendReason": "晚上不知道去哪裡？不如來到高雄市電影館沉浸在好電影的時光中吧！",
+        "suitableFor": [
+          "情侶",
+          "朋友聚會",
+          "獨自前往"
+        ],
+        "estimatedStayMinutes": 120,
+        "hasAircon": null
+      },
+      "updatedAt": "2026-12-18T01:11:16.478449+00:00"
     },
     {
       "id": "culture-6b06a61326b3245efc753886",
@@ -12768,7 +12694,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b06a61326b3245efc75387f",
@@ -12806,7 +12732,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a74f60526b32427d060436a",
@@ -12843,7 +12769,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6afc0ec726b3245efc753807",
@@ -12880,7 +12806,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b0804be26b3245efc753893",
@@ -12918,7 +12844,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6afeb30b26b3245efc75382d",
@@ -12956,7 +12882,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b0804be26b3245efc753892",
@@ -12994,7 +12920,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6ab0ee97eb4399d01039b1eb",
@@ -13031,7 +12957,7 @@
         "estimatedStayMinutes": 2880,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b1bacf4647a7a6fb5be8547",
@@ -13068,7 +12994,7 @@
         "estimatedStayMinutes": 2880,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6ac5340f26b324165c32e5ac",
@@ -13105,7 +13031,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6afc0ec726b3245efc753806",
@@ -13143,7 +13069,7 @@
         "estimatedStayMinutes": 100,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6afeb30b26b3245efc75382e",
@@ -13181,7 +13107,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b09554d26b3245efc7538ab",
@@ -13219,7 +13145,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b166cc3647a94570fc7aefb",
@@ -13256,7 +13182,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6acfc10326b324165c32e5f8",
@@ -13293,7 +13219,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6af57ff726b3245efc7537c4",
@@ -13331,7 +13257,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6ad112d426b324165c32e604",
@@ -13368,7 +13294,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b053ff826b3245efc753868",
@@ -13406,7 +13332,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a10c26926b3243414cccad3",
@@ -13443,7 +13369,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a2b070926b3243414ccd1ed",
@@ -13480,7 +13406,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b09cdd3eb435b8d5058a7ac",
@@ -13518,7 +13444,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.573525+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6abe9ae326b324165c32e57e",
@@ -13556,7 +13482,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6afeb30b26b3245efc753831",
@@ -13594,7 +13520,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6af95b92eb43b0845c061f70",
@@ -13631,7 +13557,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b053ff826b3245efc75386a",
@@ -13669,7 +13595,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6afeb30b26b3245efc75382f",
@@ -13706,7 +13632,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6afeb30b26b3245efc753830",
@@ -13744,7 +13670,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b09554d26b3245efc7538ac",
@@ -13782,7 +13708,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b09554d26b3245efc7538ad",
@@ -13820,7 +13746,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6a28645126b3243414ccd0b0",
@@ -13857,7 +13783,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69f7a63626b3243414ccc55a",
@@ -13894,7 +13820,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69fa47ba26b3243414ccc5f7",
@@ -13931,7 +13857,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-68f2a6a926b324253c0da4fd",
@@ -13969,7 +13895,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69cc269326b3242a48a9dfc2",
@@ -14006,7 +13932,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b112441647a94570fc7aef2",
@@ -14042,7 +13968,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6aeee7b9647ad3bb538f9794",
@@ -14080,7 +14006,7 @@
         "estimatedStayMinutes": 240,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6aeeeff126b3245efc7537a6",
@@ -14117,7 +14043,45 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
+    },
+    {
+      "id": "culture-6b238a98647a7a6fb5be8550",
+      "title": "凝白之境──德化白瓷典藏展",
+      "city": "新北市",
+      "region": "北部",
+      "address": "",
+      "venue": "",
+      "lat": null,
+      "lon": null,
+      "category": "exhibition",
+      "start": "2027-01-06T19:00:00+08:00",
+      "end": "2027-01-16T19:00:00+08:00",
+      "price": "詳見官方資訊",
+      "isFree": false,
+      "url": "",
+      "sources": [
+        "culture"
+      ],
+      "popularityScore": 50,
+      "contentHash": "71c7c47d18d3f752",
+      "aiSource": "gemini",
+      "ai": {
+        "bullets": [
+          "展出德化白瓷，呈現白、潤、透、雅的獨特氣韻。",
+          "規劃四大主題單元，匯集瓷塑與主題茶具等日用雅物。",
+          "展期自2027年1月6日至1月16日止。"
+        ],
+        "recommendReason": "喜歡陶瓷藝術別錯過，一起沉浸在白瓷溫潤高雅的絕美氣韻中吧！",
+        "suitableFor": [
+          "獨自前往",
+          "情侶",
+          "朋友聚會"
+        ],
+        "estimatedStayMinutes": 60,
+        "hasAircon": null
+      },
+      "updatedAt": "2026-12-18T01:11:16.478449+00:00"
     },
     {
       "id": "culture-6b12f58b26b3245efc753913",
@@ -14154,7 +14118,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b223c56647a7a6fb5be854b",
@@ -14191,7 +14155,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.573525+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b22563a647a7a6fb5be854d",
@@ -14228,7 +14192,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.573525+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6ad658f626b3245efc7536b8",
@@ -14265,7 +14229,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b1faf27647a7a6fb5be8549",
@@ -14303,7 +14267,45 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
+    },
+    {
+      "id": "culture-6b2359e6647a7a6fb5be854f",
+      "title": "無界繁生 王婕林＆賴冠仲聯展",
+      "city": "未知",
+      "region": "未知",
+      "address": "",
+      "venue": "",
+      "lat": null,
+      "lon": null,
+      "category": "exhibition",
+      "start": "2027-01-09T19:00:00+08:00",
+      "end": "2027-02-20T19:00:00+08:00",
+      "price": "詳見官方資訊",
+      "isFree": false,
+      "url": "https://www.facebook.com/share/1EH5bm2beH/",
+      "sources": [
+        "culture"
+      ],
+      "popularityScore": 50,
+      "contentHash": "c86cb37e3000a140",
+      "aiSource": "gemini",
+      "ai": {
+        "bullets": [
+          "青雲畫廊展出賴冠仲漆面雕塑與王婕林複合媒材繪畫。",
+          "展期自2027年1月9日起至2月20日止。",
+          "結合立體雕塑與平面繪畫，探索光影與色彩變化。"
+        ],
+        "recommendReason": "結合精緻雕塑與繪畫創作，非常適合安排一趟沉浸色彩與光影的文藝之旅！",
+        "suitableFor": [
+          "獨自前往",
+          "情侶",
+          "朋友聚會"
+        ],
+        "estimatedStayMinutes": 60,
+        "hasAircon": null
+      },
+      "updatedAt": "2026-12-18T01:11:16.478449+00:00"
     },
     {
       "id": "culture-6ae0618f647ad3bb538f9782",
@@ -14341,7 +14343,7 @@
         "estimatedStayMinutes": 90,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6aece9f126b3245efc753798",
@@ -14379,7 +14381,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b221aad26b3246558cc511f",
@@ -14415,7 +14417,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b221aae26b3246558cc5120",
@@ -14452,7 +14454,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b1a486126b3245efc753937",
@@ -14489,11 +14491,11 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
-      "id": "culture-6b11285e26b3245efc7538eb",
-      "title": "今天換你應援 CHEER FOR ME K-CHEER IDOL FESTIVAL韓啦限定互動真人秀",
+      "id": "culture-6b11285e26b3245efc7538ec",
+      "title": "今天換你應援 CHEER FOR ME K-CHEER IDOL FESTIVAL 活動限定周邊商品",
       "city": "台北市",
       "region": "北部",
       "address": "",
@@ -14505,20 +14507,20 @@
       "end": "2027-01-17T21:00:00+08:00",
       "price": "詳見官方資訊",
       "isFree": false,
-      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1J0YDF5",
+      "url": "https://ticket.com.tw/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1J0YDFD",
       "sources": [
         "culture"
       ],
       "popularityScore": 50,
-      "contentHash": "1e61ab7dd46dedbf",
+      "contentHash": "cd57ff6590894784",
       "aiSource": "gemini",
       "ai": {
         "bullets": [
-          "於2027年1月17日晚間19:00至21:00舉行。",
-          "本次活動為韓啦限定互動真人秀。",
-          "詳細票務資訊請參考官方公告內容。"
+          "韓風應援主題展覽，現場販售限定周邊商品。",
+          "活動時間為2027年1月17日晚上7點至9點。",
+          "活動地點位於台北市，票價詳情請見官方資訊。"
         ],
-        "recommendReason": "喜歡韓系表演的朋友千萬別錯過，這場互動真人秀感覺超嗨的！",
+        "recommendReason": "快來現場挑選K-POP偶像限定周邊，一起享受充滿熱情的應援氛圍！",
         "suitableFor": [
           "朋友聚會",
           "獨自前往"
@@ -14526,7 +14528,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.478449+00:00"
     },
     {
       "id": "culture-6b221aae26b3246558cc5121",
@@ -14564,7 +14566,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": true
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b09d215647a94570fc7aeeb",
@@ -14602,7 +14604,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.573525+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6af5668f647ad3bb538f97a0",
@@ -14640,7 +14642,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b0fda1626b3245efc7538e7",
@@ -14678,7 +14680,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b114055647a94570fc7aef4",
@@ -14714,7 +14716,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6afd5e7226b3245efc753821",
@@ -14751,7 +14753,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b053ff826b3245efc753866",
@@ -14788,7 +14790,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6aa99c2e26b324165c32e40d",
@@ -14825,7 +14827,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69ea826226b3242a48a9e604",
@@ -14862,7 +14864,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-69f33dcd26b3243414ccc42c",
@@ -14898,7 +14900,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b122e6d26b3245efc7538f2",
@@ -14936,7 +14938,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b20cc6026b3246558cc5109",
@@ -14974,7 +14976,7 @@
         "estimatedStayMinutes": 60,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.573525+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6afeb30b26b3245efc75382b",
@@ -15012,7 +15014,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6afeb30b26b3245efc753829",
@@ -15049,7 +15051,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-681fa5d226b3242b74a3ba7f",
@@ -15086,7 +15088,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.281133+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     },
     {
       "id": "culture-6b0e8c4a26b3245efc7538d3",
@@ -15123,7 +15125,7 @@
         "estimatedStayMinutes": 120,
         "hasAircon": null
       },
-      "updatedAt": "2026-12-17T02:01:14.573525+00:00"
+      "updatedAt": "2026-12-18T01:11:16.179733+00:00"
     }
   ]
 }
